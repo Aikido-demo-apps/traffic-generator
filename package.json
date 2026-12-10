@@ -11,12 +11,12 @@
   "license": "ISC",
   "dependencies": {
     "@types/node": "^22.10.6",
-    "axios": "^1.7.9",
+    "axios": "^1.22.0",
     "prom-client": "^14.2.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.7.3"
   },
   "devDependencies": {
-    "@flydotio/dockerfile": "^0.7.0"
+    "@flydotio/dockerfile": "^0.7.11"
   }
 }
