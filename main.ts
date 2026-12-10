@@ -441,7 +441,7 @@ class TrafficGenerator {
 
     private async dispatchOutboundRequests(outboundUrl: string): Promise<void> {
         await Promise.all(this.TARGET_URLS.map(async (targetUrl) => {
-            const url = targetUrl + 'api/request';
+            const url = new URL('/api/request', targetUrl).toString();
             try {
                 await axios.post(url, { url: outboundUrl }, {
                     headers: { 'Content-Type': 'application/json' }
